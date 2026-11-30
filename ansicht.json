@@ -197,10 +197,10 @@
    "normal": 2500,
    "preis": 1500,
    "limit": 3,
-   "rest": 3,
+   "rest": 2,
    "ausverkauft": false,
    "imShop": true,
-   "verkauft": 0
+   "verkauft": 1
   },
   {
    "k": "teekanneneule",
@@ -333,5 +333,5 @@
    "verkauft": 0
   }
  ],
- "zeit": "2026-11-30T20:35:42.864Z"
+ "zeit": "2026-11-30T21:30:57.832Z"
 }
