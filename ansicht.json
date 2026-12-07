@@ -15,14 +15,14 @@
  },
  "angebote": [
   {
-   "figur": "tukan",
-   "preis": 1499,
-   "statt": 2500
+   "figur": "kugelfisch",
+   "preis": 2400,
+   "statt": 5000
   },
   {
-   "figur": "sockenhamster",
-   "preis": 499,
-   "statt": 1000
+   "figur": "apfelfrosch",
+   "preis": 899,
+   "statt": 2500
   }
  ],
  "kategorien": [
@@ -114,7 +114,7 @@
    "befehl": "hamster",
    "kategorie": "schnaeppchen",
    "normal": 1000,
-   "preis": 499,
+   "preis": 1000,
    "limit": null,
    "rest": null,
    "ausverkauft": false,
@@ -140,7 +140,7 @@
    "befehl": "apfel",
    "kategorie": "klassiker",
    "normal": 2500,
-   "preis": 2500,
+   "preis": 899,
    "limit": 3,
    "rest": 3,
    "ausverkauft": false,
@@ -205,7 +205,7 @@
    "befehl": "tukan",
    "kategorie": "klassiker",
    "normal": 2500,
-   "preis": 1499,
+   "preis": 2500,
    "limit": 3,
    "rest": 2,
    "ausverkauft": false,
@@ -270,7 +270,7 @@
    "befehl": "fisch",
    "kategorie": "pracht",
    "normal": 5000,
-   "preis": 5000,
+   "preis": 2400,
    "limit": 3,
    "rest": 3,
    "ausverkauft": false,
@@ -343,5 +343,5 @@
    "verkauft": 0
   }
  ],
- "zeit": "2026-12-07T19:41:56.549Z"
+ "zeit": "2026-12-07T20:30:36.948Z"
 }
